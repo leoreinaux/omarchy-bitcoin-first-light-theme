@@ -1,0 +1,40 @@
+# Bitcoin First Light — one orange scale from carbon to incandescent paper
+mode = "dark"
+
+accent = "#f7931a"
+selection = "#582b06"
+selection_foreground = "#ffe4bf"
+muted = "#b77437"
+
+splash_accent = "#f7931a"
+splash_foreground = "#ffbc69"
+
+background = "#090603"
+dark_background = "#050301"
+darker_background = "#000000"
+lighter_background = "#211305"
+
+foreground = "#f7931a"
+dark_foreground = "#c87820"
+light_foreground = "#ffbc69"
+bright_foreground = "#ffe1b8"
+
+hyprland_active_border = "rgba(f7931aff) rgba(c26206ff) 45deg"
+hyprland_inactive_border = "rgba(582b06bb)"
+
+# ANSI roles are distinguished by brightness and saturation.
+red = "#fff3e2"
+yellow = "#ffba57"
+orange = "#ff8810"
+green = "#ffcd89"
+cyan = "#ffac4b"
+blue = "#e47d0b"
+magenta = "#d28c50"
+brown = "#b77336"
+
+bright_red = "#fff8ef"
+bright_yellow = "#ffd397"
+bright_green = "#ffdeac"
+bright_cyan = "#efb77c"
+bright_blue = "#ff9e2b"
+bright_magenta = "#ffe9cd"
